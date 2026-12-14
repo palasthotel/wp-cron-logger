@@ -47,10 +47,11 @@ class WPCron extends Component {
 			}
 		}
 
-		$msg = __( "No registered hooks? Something went wrong. There should be at least WordPress core cron hooks.", 'cron-logger' );
+		// Stored log data, intentionally not translated: translating here would
+		// load the textdomain before init during cron runs (plugins_loaded).
+		$msg = "No registered hooks? Something went wrong. There should be at least WordPress core cron hooks.";
 		if ( count( $registered ) > 0 ) {
-			/* translators: %s: comma-separated list of cron hook names */
-			$msg = sprintf( __( "Registered hooks: %s", 'cron-logger' ), implode( ', ', $registered ) );
+			$msg = "Registered hooks: " . implode( ', ', $registered );
 		}
 		$this->plugin->log->addInfo( $msg );
 	}

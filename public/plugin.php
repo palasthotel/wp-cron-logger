@@ -6,7 +6,6 @@
  * Requires at least: 5.3
  * Author: Palasthotel <webmaster@palasthotel.de>
  * Author URI: https://palasthotel.de
- * Domain Path: /languages
  * Text Domain: cron-logger
  * Requires PHP: 8.1
  * License: GPL-3.0-or-later
@@ -49,11 +48,6 @@ class Plugin extends Components\Plugin {
 	 * Plugin constructor
 	 */
 	function onCreate(): void {
-
-		$this->loadTextdomain(
-			Plugin::DOMAIN,
-			"languages"
-		);
 
 		$this->timer    = new Timer();
 		$this->log      = new Log();

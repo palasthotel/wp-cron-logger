@@ -20,4 +20,3 @@ jobs:
         vendor/autoload.php
         vendor/composer/autoload_static.php
         uninstall.php
-        languages/cron-logger-de_DE.mo
