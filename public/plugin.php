@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Cron Logger
  * Description: Logs for wp-cron.php runs.
- * Version: 1.3.5
+ * Version: 1.3.6
  * Requires at least: 5.3
  * Author: Palasthotel <webmaster@palasthotel.de>
  * Author URI: https://palasthotel.de
