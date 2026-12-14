@@ -4,7 +4,7 @@ Donate link: https://palasthotel.de/
 Tags: tool, log, debug, cron, wp-cron
 Requires at least: 5.3
 Tested up to: 7.1
-Stable tag: 1.3.5
+Stable tag: 1.3.6
 Requires PHP: 8.1
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -28,6 +28,10 @@ Have you ever wondered what your WordPress is doing in wp-cron.php? Now you can 
 
 
 == Changelog ==
+
+= 1.3.6 =
+**Bug Fixes**
+* stop loading translations before init during cron runs (2029406), closes #35
 
 = 1.3.5 =
 **Bug Fixes**
