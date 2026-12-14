@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.6](https://github.com/palasthotel/wp-cron-logger/compare/v1.3.5...v1.3.6) (2026-12-14)
+
+
+### Bug Fixes
+
+* stop loading translations before init during cron runs ([2029406](https://github.com/palasthotel/wp-cron-logger/commit/2029406e56b7973adbac2adeec89d9db975f060e)), closes [#35](https://github.com/palasthotel/wp-cron-logger/issues/35)
+
 ## [1.3.5](https://github.com/palasthotel/wp-cron-logger/compare/v1.3.4...v1.3.5) (2026-10-02)
 
 
